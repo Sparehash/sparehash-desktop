@@ -1,4 +1,12 @@
-# SpareHash downloads
+<p align="center">
+  <a href="https://sparehash.com"><img src="https://raw.githubusercontent.com/Sparehash/sparehash-desktop/main/.github/logo.png" alt="SpareHash" width="280"></a>
+</p>
+
+<p align="center"><strong>SpareHash for Windows, macOS and Linux.</strong></p>
+
+<p align="center">
+  <a href="https://github.com/Sparehash/sparehash-desktop/releases/latest"><img src="https://img.shields.io/github/v/release/Sparehash/sparehash-desktop" alt="Release"></a>
+</p>
 
 [SpareHash](https://sparehash.com) is an opt-in app that uses your computer's spare CPU time to mine Monero (XMR) and pays you for it. You choose when it runs: only while the computer is idle, with a CPU limit, and you can stop or remove it at any time. Earnings, devices and payouts are managed on <https://sparehash.com>.
 
@@ -29,11 +37,11 @@ These builds are **unsigned** for now, so your system shows a standard warning t
 - **Windows SmartScreen:** if you see "Windows protected your PC", click **More info**, then **Run anyway**.
 - **macOS Gatekeeper:** open **Applications**, right-click (or Control-click) SpareHash, choose **Open**, and confirm. If macOS still blocks it, go to **System Settings > Privacy & Security** and click **Open Anyway**.
 
-Step-by-step install guides: <https://sparehash.com/docs/install>. If your antivirus flags mining software, see <https://sparehash.com/docs/antivirus>.
+Install guides: <https://sparehash.com/docs/install>. If your antivirus flags mining software, see <https://sparehash.com/docs/antivirus>.
 
 ## Headless miner for servers (Docker)
 
-`sparehash-cli` is the same miner without a window, for Linux servers and NAS boxes. The image is multi-arch (`linux/amd64`, `linux/arm64`).
+`sparehash-cli` ([binaries and releases](https://github.com/Sparehash/sparehash-cli)) is the same miner without a window, for Linux servers and NAS boxes. The image is multi-arch (`linux/amd64`, `linux/arm64`).
 
 ```sh
 docker run -d --name sparehash --restart unless-stopped --cpus 2 \
@@ -51,8 +59,15 @@ Add the template by URL in the Unraid Docker tab (Add Container, paste into *Tem
 https://raw.githubusercontent.com/Sparehash/sparehash-desktop/main/unraid/sparehash.xml
 ```
 
+## Links
+
+- Releases: <https://github.com/Sparehash/sparehash-desktop/releases>
+- Headless CLI: <https://github.com/Sparehash/sparehash-cli> · Docker image: <https://github.com/orgs/Sparehash/packages/container/package/sparehash-cli>
+- Developers: [`@sparehash/sdk`](https://www.npmjs.com/package/@sparehash/sdk), [`sparehash`](https://pypi.org/project/sparehash/), [`@sparehash/mcp`](https://www.npmjs.com/package/@sparehash/mcp)
+- Docs: <https://sparehash.com/docs/install>
+- Website: <https://sparehash.com>
+- Support: <https://sparehash.com/help> or support@sparehash.com
+
 ## Licences
 
 SpareHash is provided under the [Terms of Service](https://sparehash.com/terms) (see [`LICENSE`](LICENSE)). It runs the open-source **XMRig** miner (GPL-3.0) as a separate process. The licence text and the written offer of corresponding source code are in [`XMRIG-GPL-3.0.txt`](XMRIG-GPL-3.0.txt); the source of the pinned release is at <https://github.com/xmrig/xmrig/releases/tag/v6.22.2>.
-
-Support: <https://sparehash.com/help> or support@sparehash.com.
