@@ -1,0 +1,58 @@
+# SpareHash downloads
+
+[SpareHash](https://sparehash.com) is an opt-in app that uses your computer's spare CPU time to mine Monero (XMR) and pays you for it. You choose when it runs: only while the computer is idle, with a CPU limit, and you can stop or remove it at any time. Earnings, devices and payouts are managed on <https://sparehash.com>.
+
+This repository hosts the **downloadable installers** (see [Releases](https://github.com/Sparehash/sparehash-desktop/releases)), the Unraid template, and the licence notices. It does not contain SpareHash source code.
+
+## Download (v0.1.0)
+
+| System | File | Size | SHA-256 |
+| --- | --- | --- | --- |
+| Windows 10/11 (64-bit) installer | [`SpareHash-windows-amd64.msi`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.0/SpareHash-windows-amd64.msi) | 3.5 MB | `5ccec76760b82587a090acadd88008cffaf70b3b3666b6db92418e19b81e2d53` |
+| Windows portable bundle | [`SpareHash-windows-amd64.zip`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.0/SpareHash-windows-amd64.zip) | 3.3 MB | `38d82889aaf98c78d168ff8ed39f44cf6a605799bdafbe576ca6f0ba36b193df` |
+| macOS 11+ (Apple Silicon and Intel) | [`SpareHash-macos.dmg`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.0/SpareHash-macos.dmg) | 7.0 MB | `7ec544a44b25211f96b028a60e43cb0da99ef3075541ce2f61c909a27b397989` |
+| Linux x86-64, any distribution | [`SpareHash-linux-amd64.AppImage`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.0/SpareHash-linux-amd64.AppImage) | 3.9 MB | `c1a698c687f31b016e70ffb46cc796737fa10b6901d5c29d717f1129fef1bbce` |
+| Debian / Ubuntu x86-64 | [`SpareHash-linux-amd64.deb`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.0/SpareHash-linux-amd64.deb) | 3.3 MB | `1be52769bebe06f5883c5415b875cb95517b8334fb5428b83b6b3fd91602f285` |
+
+All checksums are also in [`SHA256SUMS`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.0/SHA256SUMS). Verify a download with `sha256sum -c SHA256SUMS` (Linux), `shasum -a 256 -c SHA256SUMS` (macOS) or `Get-FileHash` (Windows PowerShell).
+
+## System requirements
+
+- **Windows:** Windows 10 or 11, 64-bit, Microsoft WebView2 runtime.
+- **macOS:** macOS 11 or later, Apple Silicon or Intel.
+- **Linux:** 64-bit (x86-64), Ubuntu, Debian, Fedora or Arch, with GTK 3 and WebKitGTK 4.1 (`libwebkit2gtk-4.1-0`). Built against glibc 2.34 symbols (Ubuntu 22.04 / Debian 12 or newer).
+
+## Unsigned build
+
+These builds are **unsigned** for now, so your system shows a standard warning the first time you open them.
+
+- **Windows SmartScreen:** if you see "Windows protected your PC", click **More info**, then **Run anyway**.
+- **macOS Gatekeeper:** open **Applications**, right-click (or Control-click) SpareHash, choose **Open**, and confirm. If macOS still blocks it, go to **System Settings > Privacy & Security** and click **Open Anyway**.
+
+Step-by-step install guides: <https://sparehash.com/docs/install>. If your antivirus flags mining software, see <https://sparehash.com/docs/antivirus>.
+
+## Headless miner for servers (Docker)
+
+`sparehash-cli` is the same miner without a window, for Linux servers and NAS boxes. The image is multi-arch (`linux/amd64`, `linux/arm64`).
+
+```sh
+docker run -d --name sparehash --restart unless-stopped --cpus 2 \
+  -e SPAREHASH_PAIR_CODE=SH-XXXX-XXXX -e SPAREHASH_ACCEPT_TERMS=yes \
+  -v sparehash:/data ghcr.io/sparehash/sparehash-cli:latest
+```
+
+Get the pair code from your dashboard (Devices > Add another computer). Guide: <https://sparehash.com/docs/headless>.
+
+### Unraid
+
+Add the template by URL in the Unraid Docker tab (Add Container, paste into *Template*):
+
+```
+https://raw.githubusercontent.com/Sparehash/sparehash-desktop/main/unraid/sparehash.xml
+```
+
+## Licences
+
+SpareHash is provided under the [Terms of Service](https://sparehash.com/terms) (see [`LICENSE`](LICENSE)). It runs the open-source **XMRig** miner (GPL-3.0) as a separate process. The licence text and the written offer of corresponding source code are in [`XMRIG-GPL-3.0.txt`](XMRIG-GPL-3.0.txt); the source of the pinned release is at <https://github.com/xmrig/xmrig/releases/tag/v6.22.2>.
+
+Support: <https://sparehash.com/help> or support@sparehash.com.
