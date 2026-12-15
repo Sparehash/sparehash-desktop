@@ -62,7 +62,7 @@ https://raw.githubusercontent.com/Sparehash/sparehash-desktop/main/unraid/spareh
 ## Links
 
 - Releases: <https://github.com/Sparehash/sparehash-desktop/releases>
-- Headless CLI: <https://github.com/Sparehash/sparehash-cli> · Docker image: <https://github.com/orgs/Sparehash/packages/container/package/sparehash-cli>
+- Headless CLI: [`@sparehash/cli`](https://www.npmjs.com/package/@sparehash/cli) (npm), [`sparehash-cli`](https://pypi.org/project/sparehash-cli/) (PyPI), <https://github.com/Sparehash/sparehash-cli> · Docker image: <https://github.com/orgs/Sparehash/packages/container/package/sparehash-cli>
 - Developers: [`@sparehash/sdk`](https://www.npmjs.com/package/@sparehash/sdk), [`sparehash`](https://pypi.org/project/sparehash/), [`@sparehash/mcp`](https://www.npmjs.com/package/@sparehash/mcp)
 - Docs: <https://sparehash.com/docs/install>
 - Website: <https://sparehash.com>
