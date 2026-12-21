@@ -12,17 +12,17 @@
 
 This repository hosts the **downloadable installers** (see [Releases](https://github.com/Sparehash/sparehash-desktop/releases)), the Unraid template, and the licence notices. It does not contain SpareHash source code.
 
-## Download (v0.1.1)
+## Download (v0.1.3)
 
 | System | File | Size | SHA-256 |
 | --- | --- | --- | --- |
-| Windows 10/11 (64-bit) installer | [`SpareHash-windows-amd64.msi`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.1/SpareHash-windows-amd64.msi) | 3.5 MB | `53c9a54a0f8dac2100f0e9d97bb6b311dbdc86b8fcfaa8255415339c6579ebb0` |
-| Windows portable bundle | [`SpareHash-windows-amd64.zip`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.1/SpareHash-windows-amd64.zip) | 3.3 MB | `b1ced64b3aa5a8daf7bbf4031957d0b704f93f42ba29628d47d29055e469dad5` |
-| macOS 11+ (Apple Silicon and Intel) | [`SpareHash-macos.dmg`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.1/SpareHash-macos.dmg) | 6.3 MB | `c3c888e81b6f502bf493cb138a7ea8216a52f451fe75ed20e2f4cb0c3de57bd2` |
-| Linux x86-64, any distribution | [`SpareHash-linux-amd64.AppImage`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.1/SpareHash-linux-amd64.AppImage) | 3.9 MB | `14b3560ad9bb5c5706a315270db0f35232a8225bd123e96f0315a99156d10634` |
-| Debian / Ubuntu x86-64 | [`SpareHash-linux-amd64.deb`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.1/SpareHash-linux-amd64.deb) | 3.3 MB | `ed983a0149c435b9badf1e1f8e9f3f37b6eddb7d6992d37bc577c9f105e8dad1` |
+| Windows 10/11 (64-bit) installer | [`SpareHash-windows-amd64.msi`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.3/SpareHash-windows-amd64.msi) | 3.5 MB | `e90b44b5a0108ff5276c39c8661ee56468e2c2c13a54a062d6a3e1c761bb2120` |
+| Windows portable bundle | [`SpareHash-windows-amd64.zip`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.3/SpareHash-windows-amd64.zip) | 3.3 MB | `412dbe70ea0d7cf3474535247ddc33de5f24d9e82a6e3971dfeafd3f33004a09` |
+| macOS 11+ (Apple Silicon and Intel) | [`SpareHash-macos.dmg`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.3/SpareHash-macos.dmg) | 7.1 MB | `8cc8e035f8e31100694dd776ef002ef216d37f4c9c1866fecd34c025e53e69d0` |
+| Linux x86-64, any distribution | [`SpareHash-linux-amd64.AppImage`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.3/SpareHash-linux-amd64.AppImage) | 3.9 MB | `df2ddbf5b7943a03c5ef8cf6bcc6a80cda15fccdd9386103f5fc316dca8ee04e` |
+| Debian / Ubuntu x86-64 | [`SpareHash-linux-amd64.deb`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.3/SpareHash-linux-amd64.deb) | 3.3 MB | `dfb213998e49462f8a92865780f42482758bd87193ff89103e4e017218c97d4c` |
 
-All checksums are also in [`SHA256SUMS`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.1/SHA256SUMS). Verify a download with `sha256sum -c SHA256SUMS` (Linux), `shasum -a 256 -c SHA256SUMS` (macOS) or `Get-FileHash` (Windows PowerShell).
+All checksums are also in [`SHA256SUMS`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.3/SHA256SUMS). Verify a download with `sha256sum -c SHA256SUMS` (Linux), `shasum -a 256 -c SHA256SUMS` (macOS) or `Get-FileHash` (Windows PowerShell).
 
 ## System requirements
 
