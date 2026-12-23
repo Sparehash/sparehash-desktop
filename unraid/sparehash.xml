@@ -9,12 +9,12 @@
   <Privileged>false</Privileged>
   <Support>https://sparehash.com/help</Support>
   <Project>https://sparehash.com</Project>
-  <Overview>Earn from your server's spare CPU time. Pair this container with your SpareHash account using a code from Dashboard &gt; Devices, pick your payout coin on the website, and watch earnings there. Runs headless; stop the container at any time. Uses extra electricity.</Overview>
+  <Overview>Earn from your server's spare CPU time. Pair this container with your SpareHash account using a code from Dashboard &gt; Devices, set your Monero payout address on the website, and watch earnings there. Runs headless; stop the container at any time. Uses extra electricity.</Overview>
   <Category>Tools: Other:</Category>
   <WebUI>https://sparehash.com/dashboard</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/Sparehash/sparehash-desktop/main/unraid/sparehash.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/Sparehash/sparehash-desktop/main/unraid/icon.png</Icon>
-  <ExtraParams>--cpus=2 --restart=unless-stopped</ExtraParams>
+  <ExtraParams>--cpus=2 --restart=unless-stopped --user=99:100</ExtraParams>
   <PostArgs/>
   <CPUset/>
   <DateInstalled/>
@@ -25,7 +25,6 @@
   <Config Name="I agree to the terms" Target="SPAREHASH_ACCEPT_TERMS" Default="no" Mode="" Description="Set to yes to accept the terms at https://sparehash.com/terms. The container will not mine until you do." Type="Variable" Display="always" Required="true" Mask="false"/>
   <Config Name="CPU limit (%)" Target="SPAREHASH_CPU_CAP" Default="50" Mode="" Description="25, 50 or 75." Type="Variable" Display="always" Required="false" Mask="false"/>
   <Config Name="Mode" Target="SPAREHASH_MODE" Default="always" Mode="" Description="always = around the clock, idle = only while the machine is idle." Type="Variable" Display="advanced" Required="false" Mask="false"/>
-  <Config Name="Payout coin" Target="SPAREHASH_COIN" Default="" Mode="" Description="Optional. Payouts are in xmr only; leave empty." Type="Variable" Display="advanced" Required="false" Mask="false"/>
   <Config Name="Device name" Target="SPAREHASH_DEVICE_NAME" Default="unraid" Mode="" Description="Shown in your dashboard." Type="Variable" Display="advanced" Required="false" Mask="false"/>
   <Config Name="Data" Target="/data" Default="/mnt/user/appdata/sparehash" Mode="rw" Description="Keeps the pairing across restarts." Type="Path" Display="advanced" Required="true" Mask="false">/mnt/user/appdata/sparehash</Config>
 </Container>

@@ -12,22 +12,22 @@
 
 This repository hosts the **downloadable installers** (see [Releases](https://github.com/Sparehash/sparehash-desktop/releases)), the Unraid template, and the licence notices. It does not contain SpareHash source code.
 
-## Download (v0.1.3)
+## Download (v0.1.4)
 
 | System | File | Size | SHA-256 |
 | --- | --- | --- | --- |
-| Windows 10/11 (64-bit) installer | [`SpareHash-windows-amd64.msi`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.3/SpareHash-windows-amd64.msi) | 3.5 MB | `e90b44b5a0108ff5276c39c8661ee56468e2c2c13a54a062d6a3e1c761bb2120` |
-| Windows portable bundle | [`SpareHash-windows-amd64.zip`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.3/SpareHash-windows-amd64.zip) | 3.3 MB | `412dbe70ea0d7cf3474535247ddc33de5f24d9e82a6e3971dfeafd3f33004a09` |
-| macOS 11+ (Apple Silicon and Intel) | [`SpareHash-macos.dmg`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.3/SpareHash-macos.dmg) | 7.1 MB | `8cc8e035f8e31100694dd776ef002ef216d37f4c9c1866fecd34c025e53e69d0` |
-| Linux x86-64, any distribution | [`SpareHash-linux-amd64.AppImage`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.3/SpareHash-linux-amd64.AppImage) | 3.9 MB | `df2ddbf5b7943a03c5ef8cf6bcc6a80cda15fccdd9386103f5fc316dca8ee04e` |
-| Debian / Ubuntu x86-64 | [`SpareHash-linux-amd64.deb`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.3/SpareHash-linux-amd64.deb) | 3.3 MB | `dfb213998e49462f8a92865780f42482758bd87193ff89103e4e017218c97d4c` |
+| Windows 10/11 (64-bit) installer | [`SpareHash-windows-amd64.msi`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.4/SpareHash-windows-amd64.msi) | 3.8 MB | `3c7a0ed82d30802a09e52ae68a4536bbcadcd4f1a09a224ba5c4077b806908d3` |
+| Windows portable bundle | [`SpareHash-windows-amd64.zip`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.4/SpareHash-windows-amd64.zip) | 3.6 MB | `beb35241b70c89a212e342b7aa511830a23b341a92b18e428895766b2210ac04` |
+| macOS 12+ (Apple Silicon and Intel) | [`SpareHash-macos.dmg`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.4/SpareHash-macos.dmg) | 7.6 MB | `04bbcf63e404014dd170669e9699e276f819a9f563caaec3014a9ef992f894e9` |
+| Linux x86-64, any distribution | [`SpareHash-linux-amd64.AppImage`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.4/SpareHash-linux-amd64.AppImage) | 4.2 MB | `9126be30c67a803aa26f400be0c168409c25142b27a2e4ad3b46c5971e808e32` |
+| Debian / Ubuntu x86-64 | [`SpareHash-linux-amd64.deb`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.4/SpareHash-linux-amd64.deb) | 3.2 MB | `46e70c2933275ee656cf6230f95207266683537ca9f51cb278ae85d4c8cc741e` |
 
-All checksums are also in [`SHA256SUMS`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.3/SHA256SUMS). Verify a download with `sha256sum -c SHA256SUMS` (Linux), `shasum -a 256 -c SHA256SUMS` (macOS) or `Get-FileHash` (Windows PowerShell).
+All checksums are also in [`SHA256SUMS`](https://github.com/Sparehash/sparehash-desktop/releases/download/v0.1.4/SHA256SUMS). Verify a download with `sha256sum -c SHA256SUMS` (Linux), `shasum -a 256 -c SHA256SUMS` (macOS) or `Get-FileHash` (Windows PowerShell).
 
 ## System requirements
 
 - **Windows:** Windows 10 or 11, 64-bit, Microsoft WebView2 runtime.
-- **macOS:** macOS 11 or later, Apple Silicon or Intel.
+- **macOS:** macOS 12 or later, Apple Silicon or Intel.
 - **Linux:** 64-bit (x86-64), Ubuntu, Debian, Fedora or Arch, with GTK 3 and WebKitGTK 4.1 (`libwebkit2gtk-4.1-0`). Built against glibc 2.34 symbols (Ubuntu 22.04 / Debian 12 or newer).
 
 ## Unsigned build
@@ -41,7 +41,7 @@ Install guides: <https://sparehash.com/docs/install>. If your antivirus flags mi
 
 ## Headless miner for servers (Docker)
 
-`sparehash-cli` ([binaries and releases](https://github.com/Sparehash/sparehash-cli)) is the same miner without a window, for Linux servers and NAS boxes. The image is multi-arch (`linux/amd64`, `linux/arm64`).
+`sparehash-cli` ([binaries and releases](https://github.com/Sparehash/sparehash-cli)) is the same miner without a window, for Linux servers and NAS boxes. The image is for `linux/amd64`.
 
 ```sh
 docker run -d --name sparehash --restart unless-stopped --cpus 2 \
